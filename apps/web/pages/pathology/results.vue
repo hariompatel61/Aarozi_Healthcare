@@ -1240,7 +1240,6 @@ onUnmounted(() => {
               @click="handleSaveDraft"
             >
               <span>Save Draft</span>
-              <Kbd class="ml-1">Alt+D</Kbd>
             </Button>
 
             <Button
@@ -1251,7 +1250,6 @@ onUnmounted(() => {
               @click="handleValidateAndApprove"
             >
               <span>Validate &amp; Sign</span>
-              <Kbd class="ml-1">Alt+S</Kbd>
             </Button>
 
             <Button

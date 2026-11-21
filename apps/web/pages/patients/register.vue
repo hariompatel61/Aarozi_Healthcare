@@ -169,10 +169,6 @@ interface ReferralPartnerOption {
 }
 
 const partners = ref<ReferralPartnerOption[]>([
-  { id: 'ref-01', name: 'Dr. Amrit Singh', specialty: 'Cardiology', partner_type: 'doctor', commission_pct: 15 },
-  { id: 'ref-02', name: 'Dr. Neena Gupta', specialty: 'Endocrinology', partner_type: 'doctor', commission_pct: 20 },
-  { id: 'ref-03', name: 'Dr. R. Sharma', specialty: 'General Medicine', partner_type: 'doctor', commission_pct: 10 },
-  { id: 'ref-04', name: 'Apex Heart & Multispeciality', specialty: 'Hospital Hub', partner_type: 'hospital', commission_pct: 18 },
   { id: 'ref-00', name: 'Direct Walk-in / Self', specialty: 'None', partner_type: 'self', commission_pct: 0 },
 ])
 

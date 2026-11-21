@@ -259,7 +259,6 @@ const counts = computed(() => {
               <Icon name="plus" size="sm" />
             </template>
             <span>New Specimen</span>
-            <Kbd class="ml-1 hidden sm:inline-block">F3</Kbd>
           </Button>
         </div>
       </template>

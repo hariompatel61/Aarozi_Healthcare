@@ -233,7 +233,6 @@ onUnmounted(() => {
           <Icon name="search" size="xs" className="text-slate-400 group-hover:text-[#2576d2] transition-colors" />
           <span class="text-slate-500 dark:text-slate-300 font-normal">Search UHID, sample, test...</span>
         </div>
-        <Kbd size="xs">Ctrl K</Kbd>
       </button>
     </div>
 

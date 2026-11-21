@@ -170,12 +170,11 @@ function resetFilters() {
           <Button
             variant="primary"
             size="md"
-            title="Register new patient or walk-in (F2)"
+            title="Register new patient or walk-in"
             to="/patients/register"
           >
             <Icon name="plus" class="w-4 h-4" />
             <span>New Patient</span>
-            <Kbd>F2</Kbd>
           </Button>
         </div>
       </template>
@@ -245,11 +244,8 @@ function resetFilters() {
             v-model="searchQuery"
             type="search"
             placeholder="Search by UHID, Patient Name, Mobile, Test, Doctor..."
-            class="w-full pl-9 pr-14 py-2 border border-slate-300 rounded-lg text-sm text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-teal-600 focus:border-transparent transition-shadow"
+            class="w-full pl-9 pr-4 py-2 border border-slate-300 rounded-lg text-sm text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-teal-600 focus:border-transparent transition-shadow"
           />
-          <div class="absolute inset-y-0 right-0 flex items-center pr-3 pointer-events-none">
-            <Kbd>/</Kbd>
-          </div>
         </div>
 
         <!-- Filter Dropdowns & Reset -->

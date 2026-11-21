@@ -348,7 +348,6 @@ function handleGlobalKeydown(e: KeyboardEvent) {
             @click="batchApproveAll"
           >
             <span>Batch Approve Normal</span>
-            <Kbd class="ml-1">Alt+B</Kbd>
           </Button>
         </div>
       </template>
@@ -573,7 +572,6 @@ function handleGlobalKeydown(e: KeyboardEvent) {
                       @click.stop="openApproveModal(item)"
                     >
                       <span>Approve</span>
-                      <Kbd class="ml-1">Alt+A</Kbd>
                     </Button>
 
                     <Button

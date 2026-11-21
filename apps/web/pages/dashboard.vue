@@ -219,7 +219,6 @@ onMounted(() => {
                 <Icon name="plus" size="sm" />
               </template>
               <span>New Patient</span>
-              <Kbd class="ml-1 hidden sm:inline-block">F2</Kbd>
             </Button>
           </NuxtLink>
         </div>
@@ -394,7 +393,6 @@ onMounted(() => {
                     <Icon name="shield-check" size="sm" />
                   </template>
                   <span>Open Verification Queue</span>
-                  <Kbd class="ml-1.5">Alt+A</Kbd>
                 </Button>
               </NuxtLink>
             </div>
